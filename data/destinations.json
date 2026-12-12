@@ -1,0 +1,254 @@
+[
+  {
+    "id": "alleppey-backwaters",
+    "slug": "alleppey-backwaters",
+    "name": "Alleppey & Kumarakom Backwaters",
+    "country": "India",
+    "region": "Kerala",
+    "category": "Nature",
+    "pace": "Slow",
+    "bestSeason": "Oct – Mar",
+    "duration": "4 – 6 days",
+    "crowdIndex": "Low · Quiet morning canals",
+    "tagline": "Palm-fringed lagoons, wooden houseboats, and tranquil village waterways.",
+    "description": "Drift past emerald paddy fields and coconut groves in Kerala's backwaters, pairing a traditional kettuvallam stay with Kumarakom's lakeside bird sanctuary.",
+    "highlights": [
+      "Sunrise canoe ride through narrow village canals",
+      "Private wooden houseboat cruise with onboard Kerala chef",
+      "Guided dawn walk at Kumarakom Bird Sanctuary"
+    ],
+    "image": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=1200&q=80",
+    "imageAlt": "Palm-lined tranquil backwaters and wooden boat in Alleppey, Kerala, India"
+  },
+  {
+    "id": "munnar-western-ghats",
+    "slug": "munnar-western-ghats",
+    "name": "Munnar & Western Ghats",
+    "country": "India",
+    "region": "Kerala",
+    "category": "Nature",
+    "pace": "Unhurried",
+    "bestSeason": "Sep – Mar",
+    "duration": "4 – 6 days",
+    "crowdIndex": "Low · Private tea estate trails",
+    "tagline": "Mist-draped tea gardens, Shola forest ridges, and cool mountain air.",
+    "description": "Unwind among rolling emerald tea plantations at 1,600 meters, walking quiet ridge trails and staying in restored colonial-era tea bungalows.",
+    "highlights": [
+      "Guided sunrise ridge walk above Kolukkumalai",
+      "Single-estate tea tasting and leaf-to-cup walk",
+      "Spotting Nilgiri tahr in Eravikulam National Park"
+    ],
+    "image": "https://images.unsplash.com/photo-1593693397690-362cb9666fc2?auto=format&fit=crop&w=1200&q=80",
+    "imageAlt": "Misty green tea plantations in Munnar, Kerala, India"
+  },
+  {
+    "id": "coorg-kabini-forests",
+    "slug": "coorg-kabini-forests",
+    "name": "Coorg & Kabini Forests",
+    "country": "India",
+    "region": "Karnataka",
+    "category": "Nature",
+    "pace": "Slow",
+    "bestSeason": "Oct – Apr",
+    "duration": "4 – 5 days",
+    "crowdIndex": "Low · Shaded coffee estates",
+    "tagline": "Misty Western Ghats coffee estates, bamboo groves, and river safaris.",
+    "description": "Wake to birdcall in Kodagu's shade-grown coffee plantations before heading to Kabini's tranquil backwaters for dawn wildlife boat safaris.",
+    "highlights": [
+      "Morning botanical walk through heritage coffee & cardamom estates",
+      "Quiet boat safari along the Kabini River",
+      "Waterfall trail through Brahmagiri's forested slopes"
+    ],
+    "image": "https://images.unsplash.com/photo-1588416936097-41850ab3d86d?auto=format&fit=crop&w=1200&q=80",
+    "imageAlt": "Lush misty green forest hills in Coorg, Karnataka, India"
+  },
+  {
+    "id": "jaipur-udaipur-rajasthan",
+    "slug": "jaipur-udaipur-rajasthan",
+    "name": "Jaipur & Udaipur Heritage",
+    "country": "India",
+    "region": "Rajasthan",
+    "category": "Culture",
+    "pace": "Unhurried",
+    "bestSeason": "Oct – Mar",
+    "duration": "6 – 8 days",
+    "crowdIndex": "Moderate · Early-morning fort access",
+    "tagline": "Sandstone hill forts, lakeside marble palaces, and living craft ateliers.",
+    "description": "Experience Rajasthan's royal architecture at a calm pace—from dawn walks in Amber Fort to sunset boat rides across Lake Pichola.",
+    "highlights": [
+      "Early-morning architectural walk at Amber Fort & Panna Meena Kund",
+      "Block-printing workshop with fifth-generation Bagru artisans",
+      "Twilight boat cruise on Lake Pichola in Udaipur"
+    ],
+    "image": "https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=1200&q=80",
+    "imageAlt": "Historic Hawa Mahal sandstone facade in Jaipur, Rajasthan, India"
+  },
+  {
+    "id": "agra-taj-circuit",
+    "slug": "agra-taj-circuit",
+    "name": "Agra & Mughal Gardens",
+    "country": "India",
+    "region": "Uttar Pradesh",
+    "category": "Culture",
+    "pace": "Slow",
+    "bestSeason": "Oct – Mar",
+    "duration": "3 – 4 days",
+    "crowdIndex": "Moderate · First-light entry",
+    "tagline": "Dawn marble silhouettes, riverside charbagh gardens, and Fatehpur Sikri.",
+    "description": "See Agra beyond a hurried day trip—entering the Taj Mahal at first light, exploring Mehtab Bagh across the Yamuna, and walking Fatehpur Sikri's quiet red-sandstone courtyards.",
+    "highlights": [
+      "First-light guided visit to the Taj Mahal",
+      "Sunset view from Mehtab Bagh riverside gardens",
+      "Inlay marble craft visit with Agra pietra dura masters"
+    ],
+    "image": "https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=1200&q=80",
+    "imageAlt": "Taj Mahal reflecting in calm water at sunrise in Agra, India"
+  },
+  {
+    "id": "varanasi-sarnath-ghats",
+    "slug": "varanasi-sarnath-ghats",
+    "name": "Varanasi & Sarnath Ghats",
+    "country": "India",
+    "region": "Uttar Pradesh",
+    "category": "Culture",
+    "pace": "Unhurried",
+    "bestSeason": "Oct – Mar",
+    "duration": "3 – 5 days",
+    "crowdIndex": "Moderate · Dawn river boats",
+    "tagline": "Sunrise wooden rowboats, ancient stone ghats, and silk-weaving lanes.",
+    "description": "Witness Varanasi at its quietest from a wooden rowboat at dawn, visit Banarasi handloom weavers, and spend a peaceful afternoon in Sarnath's deer park.",
+    "highlights": [
+      "Dawn rowboat journey from Assi Ghat to Manikarnika",
+      "Banarasi silk-weaving studio visit in Madanpura",
+      "Afternoon heritage walk through Sarnath's stupas"
+    ],
+    "image": "https://images.unsplash.com/photo-1561361513-2d000a50f0dc?auto=format&fit=crop&w=1200&q=80",
+    "imageAlt": "Ancient stone ghats and wooden boats along the Ganges in Varanasi, India"
+  },
+  {
+    "id": "old-delhi-awadhi",
+    "slug": "old-delhi-awadhi",
+    "name": "Old Delhi & Awadhi Kitchens",
+    "country": "India",
+    "region": "Delhi & Lucknow",
+    "category": "Food",
+    "pace": "Unhurried",
+    "bestSeason": "Oct – Mar",
+    "duration": "4 – 6 days",
+    "crowdIndex": "Moderate · Morning market hours",
+    "tagline": "Spice-scented heritage lanes, slow-cooked dum kitchens, and haveli dinners.",
+    "description": "Trace North India's culinary heritage from Khari Baoli's spice bazaars and Jama Masjid's morning lanes to Lucknow's refined Awadhi kitchens.",
+    "highlights": [
+      "Morning spice and street-food walk in Old Delhi",
+      "Private Awadhi dum-cooking session in a restored haveli",
+      "Evening heritage courtyard tea and kebab tasting in Lucknow"
+    ],
+    "image": "https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=1200&q=80",
+    "imageAlt": "Traditional Indian thali and aromatic spices in Delhi, India"
+  },
+  {
+    "id": "fort-kochi-malabar",
+    "slug": "fort-kochi-malabar",
+    "name": "Fort Kochi & Malabar Coast",
+    "country": "India",
+    "region": "Kerala",
+    "category": "Food",
+    "pace": "Slow",
+    "bestSeason": "Nov – Mar",
+    "duration": "4 – 5 days",
+    "crowdIndex": "Low · Quiet coastal lanes",
+    "tagline": "Historic spice warehouses, coastal seafood curries, and shaded courtyard cafés.",
+    "description": "Savor the Malabar Coast's centuries-old spice trade with home-cooked Syrian Christian and Moplah recipes, fresh catch by the Chinese fishing nets, and art-filled heritage inns.",
+    "highlights": [
+      "Spice market walk through Mattancherry's historic warehouses",
+      "Home-kitchen Malabar seafood & appam cooking class",
+      "Sunset stroll along Fort Kochi's Chinese fishing nets"
+    ],
+    "image": "https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=1200&q=80",
+    "imageAlt": "Aromatic South Indian biryani and coastal spices in Kochi, India"
+  },
+  {
+    "id": "goa-konkan-spice-coast",
+    "slug": "goa-konkan-spice-coast",
+    "name": "South Goa & Konkan Kitchens",
+    "country": "India",
+    "region": "Goa",
+    "category": "Food",
+    "pace": "Slow",
+    "bestSeason": "Nov – Mar",
+    "duration": "4 – 6 days",
+    "crowdIndex": "Low · Quiet heritage villages",
+    "tagline": "Wood-fired village bakeries, spice orchards, and Konkani coastal tables.",
+    "description": "Step away from busy beach strips into South Goa's quiet Portuguese-Konkani villages, tasting freshly baked poi bread, heirloom coconut curries, and farm-grown spices.",
+    "highlights": [
+      "Morning visit to a traditional wood-fired village poder bakery",
+      "Organic spice plantation lunch in Ponda",
+      "Private Konkani seafood & kokum tasting in Chandor"
+    ],
+    "image": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=1200&q=80",
+    "imageAlt": "Palm-fringed quiet coastal shore in South Goa, India"
+  },
+  {
+    "id": "leh-ladakh-nubra",
+    "slug": "leh-ladakh-nubra",
+    "name": "Leh-Ladakh & Nubra Valley",
+    "country": "India",
+    "region": "Ladakh",
+    "category": "Adventure",
+    "pace": "Active",
+    "bestSeason": "Jun – Sep",
+    "duration": "7 – 9 days",
+    "crowdIndex": "Low · High-altitude valleys",
+    "tagline": "Turquoise Himalayan lakes, high mountain passes, and cliffside monasteries.",
+    "description": "Acclimatize gently in Leh before crossing Khardung La into Nubra's silver sand dunes and waking beside the cobalt waters of Pangong Tso.",
+    "highlights": [
+      "Morning prayer ceremony at Thiksey Monastery",
+      "Scenic drive across Khardung La into Nubra Valley",
+      "Lakeside stargazing camp near Pangong Tso"
+    ],
+    "image": "https://images.unsplash.com/photo-1581793745862-99fde7fa73d2?auto=format&fit=crop&w=1200&q=80",
+    "imageAlt": "Pangong Lake and snow-capped Himalayan mountains in Ladakh, India"
+  },
+  {
+    "id": "rishikesh-himalayan-foothills",
+    "slug": "rishikesh-himalayan-foothills",
+    "name": "Rishikesh & Ganga Foothills",
+    "country": "India",
+    "region": "Uttarakhand",
+    "category": "Adventure",
+    "pace": "Active",
+    "bestSeason": "Sep – Nov, Feb – May",
+    "duration": "4 – 6 days",
+    "crowdIndex": "Moderate · Quiet upstream camps",
+    "tagline": "Emerald Himalayan river rapids, forested ridge treks, and riverside calm.",
+    "description": "Combine white-water rafting on the upper Ganga and pine-forest treks above Rishikesh with restorative evening Ganga aarti by the riverbanks.",
+    "highlights": [
+      "Guided white-water rafting from Shivpuri to Rishikesh",
+      "Sunrise Himalayan foothill trek to Kunjapuri Temple",
+      "Quiet riverside yoga and evening Ganga aarti at Parmarth Niketan"
+    ],
+    "image": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=1200&q=80",
+    "imageAlt": "Vibrant Indian mountain landscape and river valley in Uttarakhand, India"
+  },
+  {
+    "id": "spiti-valley-himalayas",
+    "slug": "spiti-valley-himalayas",
+    "name": "Spiti Valley & Pin Parvati",
+    "country": "India",
+    "region": "Himachal Pradesh",
+    "category": "Adventure",
+    "pace": "Active",
+    "bestSeason": "Jun – Sep",
+    "duration": "7 – 9 days",
+    "crowdIndex": "Low · Remote high-altitude villages",
+    "tagline": "Moonlit Himalayan canyons, cliffside Key Monastery, and fossil villages.",
+    "description": "Journey across dramatic high-altitude desert valleys in Himachal Pradesh, staying in warm homestays in Langza and Kibber under brilliant Milky Way skies.",
+    "highlights": [
+      "Sunrise meditation visit at 1,000-year-old Key Monastery",
+      "High-altitude village trail between Langza, Hikkim, and Komic",
+      "Stargazing session in Kaza's clear Himalayan night sky"
+    ],
+    "image": "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=1200&q=80",
+    "imageAlt": "Dramatic Himalayan mountain pass and valley in Spiti, Himachal Pradesh, India"
+  }
+]

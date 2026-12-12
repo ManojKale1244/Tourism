@@ -1,0 +1,145 @@
+================================================================================
+HAVENA — SMART TOURISM WEBSITE (PROJECT OVERVIEW)
+================================================================================
+
+1. PROJECT GOAL
+--------------------------------------------------------------------------------
+Havena is a responsive smart tourism web application designed to help visitors
+discover curated travel destinations across India and submit tailored trip
+inquiries. The visual direction uses a calm white (#FFFFFF) and warm ivory
+(#FAF8F4) canvas, deep forest green (#182B23) headings, dark charcoal (#2D3330)
+body text, and a single muted emerald accent (#28664E), paired with refined
+typography (Cormorant Garamond + Plus Jakarta Sans), generous whitespace,
+subtle borders, and large inline SVG icons.
+
+
+2. TECH STACK
+--------------------------------------------------------------------------------
+- Frontend: Semantic HTML5, CSS3 (CSS Grid & Flexbox), Vanilla JavaScript
+- Backend:  Node.js + Express (express)
+- Database: Local MongoDB (mongodb driver) storing submitted trip inquiries
+- Data:     Curated Indian destination catalog in data/destinations.json
+
+
+3. PROJECT FILE STRUCTURE
+--------------------------------------------------------------------------------
+d:\MandBadak\
+  package.json            Project manifest, dependencies (express, mongodb),
+                          and "start": "node server.js" script.
+  server.js               Express web server, static file hosting (public/),
+                          REST JSON API, and MongoDB connection/persistence.
+  README.md               Quick-start installation and database migration notes.
+  PROJECT_OVERVIEW.txt    This complete project explanation.
+  data\
+    destinations.json     12 curated Indian destinations (3 per category:
+                          Nature, Culture, Food, Adventure).
+    inquiries.json        Legacy local JSON file from earlier pre-MongoDB runs.
+  public\
+    index.html            Semantic HTML5 page structure and inline SVG icons.
+    styles.css            Responsive layout, typography, animations, and
+                          accessibility focus/motion rules.
+    app.js                Modular client-side logic for slideshow, filtering,
+                          modal details, and inquiry form submission.
+
+
+4. FRONTEND FEATURES & SECTIONS
+--------------------------------------------------------------------------------
+A. Header & Navigation
+   - Location-pin SVG logo + "Havena" brand wordmark.
+   - Primary links: Home (#home), Destinations (#destinations),
+     Experiences (#experiences), About (#about), plus "Plan your trip" CTA.
+   - Accessible mobile menu toggle (aria-expanded, aria-controls, dynamic
+     aria-label, hamburger/close icon swap, Escape-key close).
+
+B. Hero Section (#home)
+   - Wide, low-profile panoramic stage with 8 Indian destination photographs:
+     1. Agra, Uttar Pradesh      5. Varanasi, Uttar Pradesh
+     2. Alleppey, Kerala         6. Munnar, Kerala
+     3. Jaipur, Rajasthan        7. South Goa, India
+     4. Leh-Ladakh, Himalayas    8. Spiti Valley, Himachal
+   - Smooth 1.35s crossfade and 6.5s slow-zoom (Ken Burns) animation cycling
+     automatically every 5.5 seconds, with interactive slide dots and a
+     translucent place label.
+   - Dark gradient overlay ensuring crisp readability for the headline
+     ("Find your kind of somewhere."), supporting copy, and search bar
+     ("Explore destinations") that filters and scrolls to #destinations.
+
+C. Sample Day Itinerary (#experiences)
+   - 4 visual steps with times, step numbers, and 42px inline SVG icons:
+     - 07:30 AM: Dawn Walk & Quiet Streets
+     - 11:00 AM: Local Studio & Market
+     - 03:00 PM: Unhurried Afternoon Pause
+     - 07:30 PM: Seasonal Regional Table
+   - Includes a "Submit a trip inquiry" button linking to #inquire.
+
+D. Featured Destinations (#destinations)
+   - Loaded dynamically from GET /api/destinations (not hardcoded).
+   - 5 oversized-icon filter tabs: All Places, Nature, Culture, Food, Adventure.
+   - Additional keyword search and travel-pace filter (Slow, Unhurried, Active).
+   - Destination cards feature 4:3 photography, category badge, location,
+     suggested duration, crowd rhythm, and refined hover effects (card lift +
+     gentle image zoom).
+   - Clicking "View Details" opens an accessible modal dialog with full
+     description, best season, highlights, and a pre-filled "Inquire" button.
+
+E. About Section (#about)
+   - Concise editorial overview of Havena's season-aware philosophy and key
+     highlights (6+ Regions, 24 Hours reply, Low-Impact local stays).
+
+F. Trip Inquiry Form (#inquire)
+   - Fields: Full Name, Email Address, Destination (synced with API),
+     Travel Dates, Party Size (1-20), Preferred Pace, and Message.
+   - Client-side validation highlights invalid fields (aria-invalid), shows
+     inline error messages, and focuses the first invalid input.
+   - Submits JSON to POST /api/inquiries and ONLY displays the confirmation
+     screen (with Reference ID HV-XXXXXX) when the server explicitly responds
+     with HTTP 201 and received: true.
+
+G. Footer
+   - Clean white-background 3-column layout with brand mark, short description,
+     navigation links, and contact details.
+
+
+5. BACKEND API & MONGODB DATABASE (server.js)
+--------------------------------------------------------------------------------
+- Serves all frontend assets from public/ using express.static.
+- MongoDB Connection:
+  - Default URI:        mongodb://127.0.0.1:27017
+  - Default Database:   havena_tourism
+  - Collection:         inquiries
+  - Configurable via environment variables MONGODB_URI and MONGODB_DB.
+- Endpoints:
+  - GET  /api/health              Returns server status and MongoDB ping state.
+  - GET  /api/destinations        Returns destinations filtered by category,
+                                  pace, or search query (?category=&pace=&q=).
+  - GET  /api/destinations/:slug  Returns a single destination or 404 JSON.
+  - GET  /api/inquiries           Returns up to 50 recent inquiries from
+                                  MongoDB sorted newest-first.
+  - POST /api/inquiries           Validates all required fields on the server,
+                                  generates a referenceId (HV-XXXXXX), inserts
+                                  into MongoDB, and returns 201 JSON (or 400/500
+                                  readable JSON errors).
+
+
+6. ACCESSIBILITY & MOTION
+--------------------------------------------------------------------------------
+- Semantic HTML5 landmarks and explicit <label for="..."> associations.
+- Universal :focus-visible outlines across all interactive controls.
+- Descriptive alt text on all hero and destination images.
+- @media (prefers-reduced-motion: reduce) disables transitions, smooth
+  scrolling, and automatic hero slideshow movement.
+
+
+7. HOW TO RUN & VERIFY
+--------------------------------------------------------------------------------
+1. Ensure local MongoDB is running on mongodb://127.0.0.1:27017.
+2. From d:\MandBadak, install dependencies if needed:
+     npm.cmd install   (in PowerShell)  or  npm install   (in cmd/bash)
+3. Start the Express server:
+     node server.js
+4. Open http://localhost:3000 in your browser.
+5. To verify saved inquiries:
+   - Browser API:     http://localhost:3000/api/inquiries
+   - MongoDB Compass: Connect to mongodb://127.0.0.1:27017, refresh, and open
+                      havena_tourism -> inquiries.
+================================================================================
